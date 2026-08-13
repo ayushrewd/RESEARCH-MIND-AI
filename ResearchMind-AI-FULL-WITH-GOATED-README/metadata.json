@@ -1,0 +1,6 @@
+{
+  "name": "ResearchMind AI",
+  "description": "Intelligent Research Assistant - Production RAG System with Document Analysis, Semantic Search, Citations, and Export",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
